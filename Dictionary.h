@@ -138,3 +138,6 @@ void *qsDictionaryGetValue(const struct QsDictionary *dict);
 __attribute__((visibility("default")))
 QS_EXPORT
 bool qsDictionaryIsEmpty(const struct QsDictionary *dict);
+
+
+#undef QS_EXPORT
